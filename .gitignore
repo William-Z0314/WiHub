@@ -1,0 +1,16 @@
+# 生产配置与密钥（请勿提交真实密钥）
+config.php
+
+# 运行期上传文件与 SQLite 数据库
+previews/*
+!previews/.gitkeep
+previews.db
+*.db
+*.sqlite
+*.sqlite3
+
+# 服务器环境与系统文件
+.user.ini
+.well-known/
+*.tar.gz
+.DS_Store
